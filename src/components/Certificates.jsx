@@ -241,7 +241,7 @@ export default function Certificates() {
                   onClick={(e) => e.stopPropagation()}
                   className="relative w-full max-w-4xl rounded-3xl bg-[var(--surface)] border border-[var(--border)] p-5 sm:p-7 shadow-2xl"
                 >
-                  <div className="flex items-start justify-between gap-4 mb-5">
+                  <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 sm:gap-4 mb-5">
                     <div>
                       <span className="text-[11px] font-bold uppercase tracking-wider text-[var(--accent)]">
                         {selectedCert.issuer}

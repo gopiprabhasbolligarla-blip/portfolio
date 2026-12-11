@@ -128,7 +128,7 @@ export const portfolioData = {
       credentialId: "60005/EXCELR/EDL/09092026",
       credentialUrl: null,
       pdf: "/certificates/excelr-git-github.pdf",
-      image: null
+      image: "/certificates/excelr-git-github.jpg"
     },
     {
       id: "cert-google-ux",
@@ -137,7 +137,7 @@ export const portfolioData = {
       date: "Jun 22, 2025",
       credentialUrl: "https://coursera.org/verify/ULLOT1TNAQBU",
       pdf: "/certificates/google-ux-design.pdf",
-      image: null
+      image: "/certificates/google-ux-design.jpg"
     },
     {
       id: "cert-cu-predictive-modeling",
@@ -146,7 +146,7 @@ export const portfolioData = {
       date: "Nov 3, 2026",
       credentialUrl: "https://coursera.org/verify/EHZRNBUCB8LO",
       pdf: "/certificates/predictive-modeling-analytics.pdf",
-      image: null
+      image: "/certificates/predictive-modeling-analytics.jpg"
     },
     {
       id: "cert-ibm-cybersecurity",
@@ -155,7 +155,7 @@ export const portfolioData = {
       date: "Oct 27, 2026",
       credentialUrl: "https://coursera.org/verify/CV6JAMH7QIOY",
       pdf: "/certificates/cybersecurity-essentials.pdf",
-      image: null
+      image: "/certificates/cybersecurity-essentials.jpg"
     },
     {
       id: "cert-buffalo-blockchain-basics",
@@ -164,7 +164,7 @@ export const portfolioData = {
       date: "Nov 3, 2026",
       credentialUrl: "https://coursera.org/verify/T4NJ7AM2C1L3",
       pdf: "/certificates/blockchain-basics.pdf",
-      image: null
+      image: "/certificates/blockchain-basics.jpg"
     },
     {
       id: "cert-coursera-photoshop",
@@ -173,7 +173,7 @@ export const portfolioData = {
       date: "Jun 22, 2025",
       credentialUrl: "https://coursera.org/verify/5769JBOIEFB0",
       pdf: "/certificates/coursera-photoshop.pdf",
-      image: null
+      image: "/certificates/coursera-photoshop.jpg"
     }
   ],
 
