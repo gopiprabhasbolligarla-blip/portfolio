@@ -110,11 +110,17 @@ export default function Certificates() {
       }
     };
 
+    const preventBackgroundScroll = (e) => {
+      e.preventDefault();
+    };
+
     if (selectedCert) {
       document.documentElement.style.overflow = 'hidden';
       document.body.style.overflow = 'hidden';
       getLenis()?.stop();
       window.addEventListener('keydown', handleKeyDown);
+      window.addEventListener('wheel', preventBackgroundScroll, { passive: false });
+      window.addEventListener('touchmove', preventBackgroundScroll, { passive: false });
     } else {
       document.documentElement.style.overflow = '';
       document.body.style.overflow = '';
@@ -126,6 +132,8 @@ export default function Certificates() {
       document.body.style.overflow = '';
       getLenis()?.start();
       window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('wheel', preventBackgroundScroll);
+      window.removeEventListener('touchmove', preventBackgroundScroll);
     };
   }, [selectedCert]);
 
